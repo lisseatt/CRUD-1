@@ -1,0 +1,94 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 4 Creaci\u00F3n de base de datos y conexi\u00F3n con interfaz grafica\\CRUD\\CRUD1_19881837\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DDEE3B3F-3D5A-4A60-86E5-1457B7A2EC3E}|CRUD1_19881837\\CRUD1_19881837.csproj|c:\\users\\mineducyt\\onedrive\\documentos\\tecno arci\\practica 4 creaci\u00F3n de base de datos y conexi\u00F3n con interfaz grafica\\crud\\crud1_19881837\\crud1_19881837\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDEE3B3F-3D5A-4A60-86E5-1457B7A2EC3E}|CRUD1_19881837\\CRUD1_19881837.csproj|solutionrelative:crud1_19881837\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDEE3B3F-3D5A-4A60-86E5-1457B7A2EC3E}|CRUD1_19881837\\CRUD1_19881837.csproj|c:\\users\\mineducyt\\onedrive\\documentos\\tecno arci\\practica 4 creaci\u00F3n de base de datos y conexi\u00F3n con interfaz grafica\\crud\\crud1_19881837\\crud1_19881837\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDEE3B3F-3D5A-4A60-86E5-1457B7A2EC3E}|CRUD1_19881837\\CRUD1_19881837.csproj|solutionrelative:crud1_19881837\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDEE3B3F-3D5A-4A60-86E5-1457B7A2EC3E}|CRUD1_19881837\\CRUD1_19881837.csproj|c:\\users\\mineducyt\\onedrive\\documentos\\tecno arci\\practica 4 creaci\u00F3n de base de datos y conexi\u00F3n con interfaz grafica\\crud\\crud1_19881837\\crud1_19881837\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDEE3B3F-3D5A-4A60-86E5-1457B7A2EC3E}|CRUD1_19881837\\CRUD1_19881837.csproj|solutionrelative:crud1_19881837\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDEE3B3F-3D5A-4A60-86E5-1457B7A2EC3E}|CRUD1_19881837\\CRUD1_19881837.csproj|c:\\users\\mineducyt\\onedrive\\documentos\\tecno arci\\practica 4 creaci\u00F3n de base de datos y conexi\u00F3n con interfaz grafica\\crud\\crud1_19881837\\crud1_19881837\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDEE3B3F-3D5A-4A60-86E5-1457B7A2EC3E}|CRUD1_19881837\\CRUD1_19881837.csproj|solutionrelative:crud1_19881837\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 4 Creaci\u00F3n de base de datos y conexi\u00F3n con interfaz grafica\\CRUD\\CRUD1_19881837\\CRUD1_19881837\\Form2.cs",
+              "RelativeDocumentMoniker": "CRUD1_19881837\\Form2.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 4 Creaci\u00F3n de base de datos y conexi\u00F3n con interfaz grafica\\CRUD\\CRUD1_19881837\\CRUD1_19881837\\Form2.cs",
+              "RelativeToolTip": "CRUD1_19881837\\Form2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T16:26:01.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 4 Creaci\u00F3n de base de datos y conexi\u00F3n con interfaz grafica\\CRUD\\CRUD1_19881837\\CRUD1_19881837\\Form2.cs",
+              "RelativeDocumentMoniker": "CRUD1_19881837\\Form2.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 4 Creaci\u00F3n de base de datos y conexi\u00F3n con interfaz grafica\\CRUD\\CRUD1_19881837\\CRUD1_19881837\\Form2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CRUD1_19881837\\Form2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T16:07:35.623Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 4 Creaci\u00F3n de base de datos y conexi\u00F3n con interfaz grafica\\CRUD\\CRUD1_19881837\\CRUD1_19881837\\Form1.cs",
+              "RelativeDocumentMoniker": "CRUD1_19881837\\Form1.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 4 Creaci\u00F3n de base de datos y conexi\u00F3n con interfaz grafica\\CRUD\\CRUD1_19881837\\CRUD1_19881837\\Form1.cs",
+              "RelativeToolTip": "CRUD1_19881837\\Form1.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswCAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T16:03:32.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 4 Creaci\u00F3n de base de datos y conexi\u00F3n con interfaz grafica\\CRUD\\CRUD1_19881837\\CRUD1_19881837\\Form1.cs",
+              "RelativeDocumentMoniker": "CRUD1_19881837\\Form1.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\OneDrive\\Documentos\\Tecno Arci\\Practica 4 Creaci\u00F3n de base de datos y conexi\u00F3n con interfaz grafica\\CRUD\\CRUD1_19881837\\CRUD1_19881837\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CRUD1_19881837\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T15:58:30.526Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
